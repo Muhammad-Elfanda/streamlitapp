@@ -1,0 +1,5 @@
+streamlit
+experta
+matplotlib
+pandas
+numpy
